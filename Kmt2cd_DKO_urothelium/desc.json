@@ -1,0 +1,6 @@
+{
+  "coordFiles": [
+    "UMAP.coords.tsv.gz"
+  ],
+  "matrixFile": "my_interactive_portal/Kmt2cd_DKO_urothelium/exprMatrix.tsv.gz"
+}

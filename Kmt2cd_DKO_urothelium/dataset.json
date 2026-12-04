@@ -1,0 +1,217 @@
+{
+  "fileVersions": {
+    "inMeta": {
+      "fname": "/mnt/d/R/seurat/MLL3_4/cb_workspace/cellbrowser_raw_data/meta.tsv",
+      "md5": "3547e807e4",
+      "size": 662423,
+      "mtime": "2026-12-04 20:00:03"
+    },
+    "colors:clusters": {
+      "fname": "/mnt/d/R/seurat/MLL3_4/cb_workspace/cellbrowser_raw_data/cellbrowser_raw_data/clusters_colors.tsv",
+      "md5": "0db4afcdfe",
+      "size": 81,
+      "mtime": "2026-12-04 18:15:48"
+    },
+    "outMeta": {
+      "fname": "my_interactive_portal/Kmt2cd_DKO_urothelium/meta.tsv",
+      "md5": "3547e807e4",
+      "size": 662423,
+      "mtime": "2026-12-04 20:00:05"
+    },
+    "inMatrix": {
+      "fname": "/mnt/d/R/seurat/MLL3_4/cb_workspace/cellbrowser_raw_data/exprMatrix.tsv.gz",
+      "md5": "5ad0ff6bce",
+      "size": 436613511,
+      "mtime": "2026-12-04 19:57:56"
+    },
+    "exprMatrix": {
+      "fname": "my_interactive_portal/Kmt2cd_DKO_urothelium/exprMatrix.json",
+      "md5": "b759831d24",
+      "size": 476678,
+      "mtime": "2026-12-04 20:01:35"
+    },
+    "outMatrix": {
+      "fname": "my_interactive_portal/Kmt2cd_DKO_urothelium/exprMatrix.tsv.gz",
+      "md5": "5ad0ff6bce",
+      "size": 436613511,
+      "mtime": "2026-12-04 20:00:08"
+    },
+    "conf": {
+      "fname": "/mnt/d/R/seurat/MLL3_4/cb_workspace/cellbrowser_raw_data/cellbrowser.conf",
+      "md5": "8795f045e9",
+      "size": 1024,
+      "mtime": "2026-12-04 20:00:03"
+    }
+  },
+  "sampleCount": 25858,
+  "matrixWasFiltered": false,
+  "metaFields": [
+    {
+      "name": "cellId",
+      "label": "cellId",
+      "type": "uniqueString",
+      "maxSize": 18,
+      "diffValCount": 25858,
+      "md5": "52a48cb469"
+    },
+    {
+      "name": "clusters",
+      "label": "clusters",
+      "type": "enum",
+      "colors": [
+        "03c03c",
+        "0054b4",
+        "a52a2a",
+        "00ffff",
+        "ff0000",
+        "ffb347",
+        "800080"
+      ],
+      "valCounts": [
+        [
+          "2",
+          7289
+        ],
+        [
+          "6",
+          4688
+        ],
+        [
+          "1",
+          4419
+        ],
+        [
+          "7",
+          3790
+        ],
+        [
+          "4",
+          3658
+        ],
+        [
+          "3",
+          1544
+        ],
+        [
+          "5",
+          470
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 7,
+      "md5": "07b3cc8f5a"
+    },
+    {
+      "name": "sample",
+      "label": "sample",
+      "type": "enum",
+      "valCounts": [
+        [
+          "control",
+          16818
+        ],
+        [
+          "Dko",
+          9040
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 2,
+      "md5": "dc60732cd9"
+    }
+  ],
+  "matrixArrType": "Float32",
+  "labelField": "clusters",
+  "coords": [
+    {
+      "name": "coords_0",
+      "shortLabel": "UMAP",
+      "md5": "3cf27a25cc",
+      "gzip": true,
+      "minX": -4.4582586,
+      "maxX": 15.976616,
+      "minY": -1.2651451,
+      "maxY": 16.29108,
+      "type": "Float32",
+      "textFname": "UMAP.coords.tsv.gz",
+      "labelMd5": "d41d8cd98f"
+    }
+  ],
+  "hasFiles": [
+    "datasetDesc"
+  ],
+  "topMarkers": {
+    "1": [
+      "Trf"
+    ],
+    "2": [
+      "Sprr1a"
+    ],
+    "3": [
+      "Ly6d"
+    ],
+    "4": [
+      "Upk3a"
+    ],
+    "5": [
+      "Glul"
+    ],
+    "6": [
+      "Igfbp7"
+    ],
+    "7": [
+      "Gm11361"
+    ]
+  },
+  "markers": [
+    {
+      "name": "markers_0",
+      "shortLabel": "Cluster Markers",
+      "clusterList": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    }
+  ],
+  "quickGenes": [
+    [
+      "Trf",
+      "1"
+    ],
+    [
+      "Sprr1a",
+      "2"
+    ],
+    [
+      "Ly6d",
+      "3"
+    ],
+    [
+      "Upk3a",
+      "4"
+    ],
+    [
+      "Glul",
+      "5"
+    ],
+    [
+      "Igfbp7",
+      "6"
+    ],
+    [
+      "Gm11361",
+      "7"
+    ]
+  ],
+  "shortLabel": "Kmt2cd_DKO_urothelium",
+  "defColorField": "clusters",
+  "name": "Kmt2cd_DKO_urothelium",
+  "firstBuildTime": "2026-12-04T15:01:38.664061",
+  "lastBuildTime": "2026-12-04T15:01:38.664071",
+  "md5": "e547743fcf"
+}

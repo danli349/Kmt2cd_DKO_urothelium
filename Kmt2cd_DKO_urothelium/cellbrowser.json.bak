@@ -1,0 +1,29 @@
+{
+  "name": "Kmt2cd_DKO_urothelium",
+  "shortLabel": "Kmt2cd_DKO_urothelium",
+  "exprMatrix": "exprMatrix.tsv.gz",
+  "meta": "meta.tsv",
+  "geneIdType": "auto",
+  "defColorField": "clusters",
+  "labelField": "clusters",
+  "enumFields": [
+    "clusters"
+  ],
+  "coords": [
+    {
+      "file": "/mnt/d/R/seurat/MLL3_4/cb_workspace/cellbrowser_raw_data/umap_coords.tsv",
+      "shortLabel": "UMAP"
+    }
+  ],
+  "markers": [
+    {
+      "file": "/mnt/d/R/seurat/MLL3_4/cb_workspace/cellbrowser_raw_data/markers.tsv",
+      "shortLabel": "Cluster Markers"
+    }
+  ],
+  "quickGenesFile": "quickGenes.tsv",
+  "colors": {
+    "clusters": "cellbrowser_raw_data/clusters_colors.tsv"
+  },
+  "inDir": "cellbrowser_raw_data"
+}
