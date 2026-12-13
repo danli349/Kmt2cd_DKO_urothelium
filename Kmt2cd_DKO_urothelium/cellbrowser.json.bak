@@ -22,8 +22,5 @@
     }
   ],
   "quickGenesFile": "quickGenes.tsv",
-  "colors": {
-    "clusters": "cellbrowser_raw_data/clusters_colors.tsv"
-  },
   "inDir": "cellbrowser_raw_data"
 }
